@@ -15,7 +15,7 @@ This design achieves high performance on complex QA tasks while maintaining scal
   <img align="center" src="https://github.com/tejasssarnaik/ProPexRAG/blob/main/images/ProPexRAG_Diagram_final_1.jpg" />
 </p>
 <p align="center">
-  <b>Figure 1:</b> ProPEX-RAG methodology.
+  <b>Figure:</b> ProPEX-RAG methodology.
 </p>
 
 #### Check out our papers to learn more:
